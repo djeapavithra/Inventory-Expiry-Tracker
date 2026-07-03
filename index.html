@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Inventory Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📦 My Inventory Expiry Tracker</h1>
+        <div class="stats-container">
+
+    <div class="stat-card">
+        <h3 id="totalProducts">0</h3>
+        <p>📦 Total Products</p>
+    </div>
+
+    <div class="stat-card">
+        <h3 id="safeProducts">0</h3>
+        <p>🟢 Safe</p>
+    </div>
+
+    <div class="stat-card">
+        <h3 id="warningProducts">0</h3>
+        <p>🟡 Expiring Soon</p>
+    </div>
+
+    <div class="stat-card">
+        <h3 id="expiredProducts">0</h3>
+        <p>🔴 Expired</p>
+    </div>
+
+</div>
+
+        <!-- Add Product Section -->
+        <div class="form-section">
+
+            <h2>Add Product</h2>
+
+            <input
+                type="text"
+                id="productName"
+                placeholder="Enter Product Name">
+
+            <input
+                type="number"
+                id="quantity"
+                placeholder="Enter Quantity">
+
+            <input
+                type="date"
+                id="expiryDate">
+
+            <button id="addBtn">
+                Add Product
+            </button>
+
+        </div>
+
+       <!-- Search Section -->
+
+<div class="search-section">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search Product...">
+
+</div>
+
+<!-- Product List -->
+
+<h2>📋 Product List</h2>
+
+<div id="productList">
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
